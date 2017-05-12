@@ -1,4 +1,4 @@
-#Example 1
+### Example 1
 
 ```
 print Tree('(((( ((A, A), C), (A,B)), (A,B)), (A, B)), ((C, D), (C,D)));')
