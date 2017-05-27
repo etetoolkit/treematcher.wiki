@@ -53,8 +53,8 @@ print Tree('(((( ((A, A), B), (A,B)), (A,B)), (A, B)), ((C, D), (C,D)));')
    \-|
      |   /-C
       \-|
-         \-D```
-
+         \-D
+```
 
 but not
 ```print Tree('(((( ((A, A), C), (A,B)), (A,B)), (A, B)), ((C, D), (C,D)));')
@@ -83,4 +83,13 @@ but not
    \-|
      |   /-C
       \-|
-         \-D```
+         \-D
+```
+
+# Examples from user
+
+## Select species with longest branch
+
+> I seek help in choosing n taxa from a total of N taxa in my unrooted phylogenetic tree, such that the branch length for the selected n taxa is maximal - or in other words, they are most genetically diverse subset in my collection of taxa.
+
+> A bonus would to be have 1 representative from each of n clades in this tree.
